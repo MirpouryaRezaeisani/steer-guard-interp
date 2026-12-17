@@ -1,0 +1,12 @@
+services:
+  steerguard-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: steerguard-steering-api
+    ports:
+      - "8000:8000"
+    environment:
+      - STEERGUARD_VECTOR_PATH=vectors/truthful_caa_vector.pt
+      - STEERGUARD_MOCK_LLM=false
+    restart: unless-stopped

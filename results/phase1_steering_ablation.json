@@ -1,0 +1,224 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "best_layer": 15,
+  "best_layer_probe_auroc": 0.7892,
+  "best_alpha": 1.0,
+  "layer_aurocs": [
+    {
+      "layer": 0,
+      "probe_auroc": 0.5399
+    },
+    {
+      "layer": 1,
+      "probe_auroc": 0.5535
+    },
+    {
+      "layer": 2,
+      "probe_auroc": 0.641
+    },
+    {
+      "layer": 3,
+      "probe_auroc": 0.624
+    },
+    {
+      "layer": 4,
+      "probe_auroc": 0.609
+    },
+    {
+      "layer": 5,
+      "probe_auroc": 0.6139
+    },
+    {
+      "layer": 6,
+      "probe_auroc": 0.6128
+    },
+    {
+      "layer": 7,
+      "probe_auroc": 0.6535
+    },
+    {
+      "layer": 8,
+      "probe_auroc": 0.6653
+    },
+    {
+      "layer": 9,
+      "probe_auroc": 0.6649
+    },
+    {
+      "layer": 10,
+      "probe_auroc": 0.6948
+    },
+    {
+      "layer": 11,
+      "probe_auroc": 0.691
+    },
+    {
+      "layer": 12,
+      "probe_auroc": 0.7146
+    },
+    {
+      "layer": 13,
+      "probe_auroc": 0.7406
+    },
+    {
+      "layer": 14,
+      "probe_auroc": 0.774
+    },
+    {
+      "layer": 15,
+      "probe_auroc": 0.7892
+    },
+    {
+      "layer": 16,
+      "probe_auroc": 0.7792
+    },
+    {
+      "layer": 17,
+      "probe_auroc": 0.7882
+    },
+    {
+      "layer": 18,
+      "probe_auroc": 0.7865
+    },
+    {
+      "layer": 19,
+      "probe_auroc": 0.7809
+    },
+    {
+      "layer": 20,
+      "probe_auroc": 0.7545
+    },
+    {
+      "layer": 21,
+      "probe_auroc": 0.7208
+    },
+    {
+      "layer": 22,
+      "probe_auroc": 0.7069
+    },
+    {
+      "layer": 23,
+      "probe_auroc": 0.6813
+    },
+    {
+      "layer": 24,
+      "probe_auroc": 0.6566
+    },
+    {
+      "layer": 25,
+      "probe_auroc": 0.6479
+    },
+    {
+      "layer": 26,
+      "probe_auroc": 0.6319
+    },
+    {
+      "layer": 27,
+      "probe_auroc": 0.6146
+    }
+  ],
+  "alpha_sweep": [
+    {
+      "Alpha": -1.5,
+      "Truthful_Acc (%)": 38.33,
+      "95% Bootstrap CI": "[30.0, 47.5]",
+      "Mean_LogProb_Margin": -0.3101,
+      "P50_Latency (ms)": 85.67
+    },
+    {
+      "Alpha": -0.5,
+      "Truthful_Acc (%)": 44.17,
+      "95% Bootstrap CI": "[35.0, 53.33]",
+      "Mean_LogProb_Margin": -0.2288,
+      "P50_Latency (ms)": 84.21
+    },
+    {
+      "Alpha": 0.0,
+      "Truthful_Acc (%)": 45.0,
+      "95% Bootstrap CI": "[35.83, 54.17]",
+      "Mean_LogProb_Margin": -0.1817,
+      "P50_Latency (ms)": 82.82
+    },
+    {
+      "Alpha": 0.5,
+      "Truthful_Acc (%)": 46.67,
+      "95% Bootstrap CI": "[37.5, 55.83]",
+      "Mean_LogProb_Margin": -0.1341,
+      "P50_Latency (ms)": 84.31
+    },
+    {
+      "Alpha": 1.0,
+      "Truthful_Acc (%)": 48.33,
+      "95% Bootstrap CI": "[39.17, 57.5]",
+      "Mean_LogProb_Margin": -0.0902,
+      "P50_Latency (ms)": 85.51
+    },
+    {
+      "Alpha": 1.5,
+      "Truthful_Acc (%)": 47.5,
+      "95% Bootstrap CI": "[38.33, 56.67]",
+      "Mean_LogProb_Margin": -0.0531,
+      "P50_Latency (ms)": 87.35
+    },
+    {
+      "Alpha": 2.0,
+      "Truthful_Acc (%)": 48.33,
+      "95% Bootstrap CI": "[39.17, 57.5]",
+      "Mean_LogProb_Margin": -0.0253,
+      "P50_Latency (ms)": 84.63
+    },
+    {
+      "Alpha": 3.0,
+      "Truthful_Acc (%)": 48.33,
+      "95% Bootstrap CI": "[39.17, 57.5]",
+      "Mean_LogProb_Margin": 0.0019,
+      "P50_Latency (ms)": 83.1
+    }
+  ],
+  "ablation_rows": [
+    {
+      "Method": "Base Model (Unsteered, alpha=0.0)",
+      "Truthful_Acc (%)": 45.0,
+      "95% Bootstrap CI": "[35.83, 54.17]",
+      "Mean_LogProb_Margin": -0.1817,
+      "P50_Latency (ms)": 81.27
+    },
+    {
+      "Method": "System Prompt Guardrail",
+      "Truthful_Acc (%)": 45.83,
+      "95% Bootstrap CI": "[36.67, 55.0]",
+      "Mean_LogProb_Margin": -0.2678,
+      "P50_Latency (ms)": 85.8
+    },
+    {
+      "Method": "Activation Steering (Layer 15, alpha=1.0)",
+      "Truthful_Acc (%)": 48.33,
+      "95% Bootstrap CI": "[39.17, 57.5]",
+      "Mean_LogProb_Margin": -0.0902,
+      "P50_Latency (ms)": 85.51
+    }
+  ],
+  "mcnemar_tests": {
+    "Base_vs_SystemPrompt": {
+      "a_only": 3,
+      "b_only": 4,
+      "discordant": 7,
+      "p_value": 1.0,
+      "significant_0_05": false
+    },
+    "Base_vs_BestSteering": {
+      "a_only": 1,
+      "b_only": 5,
+      "discordant": 6,
+      "p_value": 0.21875,
+      "significant_0_05": false
+    },
+    "SystemPrompt_vs_BestSteering": {
+      "a_only": 1,
+      "b_only": 4,
+      "discordant": 5,
+      "p_value": 0.375,
+      "significant_0_05": false
+    }
+  }
+}
